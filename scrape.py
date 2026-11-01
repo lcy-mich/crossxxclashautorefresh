@@ -16,7 +16,7 @@ class CrossXXScraper:
         "vmess" : None,
         "ssr" : None
     }
-    cookies = {"clash_ui_verified" : "djE6MTc5MzI3NTY4MQ.4hzZulFLedkNz5sZ7HnqFtNFcIEVxZB15ZeAWEDSiBg"}
+    cookies = {"clash_ui_verified" : "djE6MTc5NjA4NTE3MA.YcJ3ioKZML2IZodSEoD5IQt9rCPLP5nM9Zb0uxakwsM"}
 
     def get(self, subType):
         print("getting "+subType)
